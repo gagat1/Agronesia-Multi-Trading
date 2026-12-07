@@ -179,16 +179,16 @@ export const ContactPage: React.FC<ContactPageProps> = ({
   };
 
   return (
-    <div className="bg-[#f1efdf]">
-      <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
+    <div className="bg-[#FFFFFF]">
+      <section className="bg-[#123B65] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#DCEBE4] mb-4">
             Contact Us
           </p>
-          <h1 className="font-editorial font-light text-[44px] sm:text-[62px] leading-[1.04] tracking-[-0.014em] text-white text-balance max-w-[16ch]">
+          <h1 className="text-[36px] sm:text-[52px] font-bold leading-[1.08] tracking-[-0.025em] text-white text-balance max-w-[16ch]">
             Let&apos;s Grow Together.
           </h1>
-          <p className="mt-5 text-[18px] leading-[1.58] text-white/85 max-w-[58ch]">
+          <p className="mt-5 text-[17px] sm:text-[18px] leading-[1.62] text-[#EAF1F7]/90 max-w-[58ch]">
             Every agricultural opportunity begins with a connection. Whether you
             are looking for agricultural products, exploring a business
             partnership, developing a production system, or discussing a trading
@@ -200,49 +200,49 @@ export const ContactPage: React.FC<ContactPageProps> = ({
       <section className="py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-[#e6ecd5] rounded-[20px] p-7 sm:p-8 space-y-6">
+            <div className="bg-[#DCEBE4] border border-[#237A55]/20 rounded-2xl p-7 sm:p-8 space-y-6 shadow-xs">
               <div>
-                <h2 className="font-editorial font-medium text-[30px] leading-[1.15] text-[#212529]">
+                <h2 className="text-[24px] font-bold leading-[1.2] text-[#123B65]">
                   Start a Conversation
                 </h2>
-                <p className="mt-2 text-[14px] leading-[1.6] text-[#353535]">
+                <p className="mt-2 text-[14px] leading-[1.6] text-[#263746]">
                   Reach our team directly by email or submit your requirements
                   using the business inquiry form.
                 </p>
               </div>
 
               <dl className="space-y-4 text-[14px]">
-                <div className="bg-white rounded-[14px] p-4">
-                  <dt className="text-xs font-semibold uppercase tracking-[0.06em] text-[#07503f]">
+                <div className="bg-white rounded-xl p-4 border border-[#123B65]/10">
+                  <dt className="text-xs font-bold uppercase tracking-[0.06em] text-[#237A55]">
                     Company Address
                   </dt>
-                  <dd className="mt-1 text-[#212529] font-medium">
+                  <dd className="mt-1 text-[#123B65] font-semibold">
                     {COMPANY_CONTACT_INFO.address}
                   </dd>
                 </div>
 
-                <div className="bg-white rounded-[14px] p-4">
-                  <dt className="text-xs font-semibold uppercase tracking-[0.06em] text-[#07503f]">
+                <div className="bg-white rounded-xl p-4 border border-[#123B65]/10">
+                  <dt className="text-xs font-bold uppercase tracking-[0.06em] text-[#237A55]">
                     Official Email
                   </dt>
                   <dd className="mt-1">
                     <a
                       href={`mailto:${COMPANY_CONTACT_INFO.email}`}
-                      className="text-[#123b65] hover:text-[#07503f] font-medium underline break-all"
+                      className="text-[#123B65] hover:text-[#237A55] font-semibold underline break-all"
                     >
                       {COMPANY_CONTACT_INFO.email}
                     </a>
                   </dd>
                 </div>
 
-                <div className="bg-white rounded-[14px] p-4">
-                  <dt className="text-xs font-semibold uppercase tracking-[0.06em] text-[#07503f]">
+                <div className="bg-white rounded-xl p-4 border border-[#123B65]/10">
+                  <dt className="text-xs font-bold uppercase tracking-[0.06em] text-[#237A55]">
                     WhatsApp &amp; Social Media
                   </dt>
-                  <dd className="mt-1 text-[#6d6d6d] text-[13px]">
+                  <dd className="mt-1 text-[#263746]/80 text-[13px]">
                     {COMPANY_CONTACT_INFO.whatsappPlaceholder}
                   </dd>
-                  <dd className="mt-1 text-[#6d6d6d] text-[13px]">
+                  <dd className="mt-1 text-[#263746]/80 text-[13px]">
                     {COMPANY_CONTACT_INFO.socialPlaceholder}
                   </dd>
                 </div>
@@ -251,25 +251,25 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           </div>
 
           <div className="lg:col-span-7">
-            <div className="bg-white rounded-[24px] p-7 sm:p-10 border border-[#c3cda7]/60">
+            <div className="bg-white rounded-2xl p-7 sm:p-10 border border-[#123B65]/15 shadow-xs">
               {submissionSuccess ? (
                 <div
                   className="py-8 space-y-5"
                   role="status"
                   aria-live="polite"
                 >
-                  <div className="w-12 h-12 rounded-full bg-[#e6ecd5] text-[#07503f] inline-flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-xl bg-[#DCEBE4] text-[#237A55] inline-flex items-center justify-center">
                     <CheckCircle2 className="w-6 h-6" />
                   </div>
                   <div className="space-y-2">
-                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#07503f] tabular-nums">
+                    <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#237A55] tabular-nums">
                       Reference: {submissionSuccess.referenceId} · Category:{' '}
                       {submissionSuccess.category}
                     </p>
-                    <h2 className="font-editorial font-medium text-[34px] leading-[1.12] text-[#212529]">
+                    <h2 className="text-[28px] font-bold leading-[1.18] text-[#123B65]">
                       Inquiry Received by Server
                     </h2>
-                    <p className="text-[16px] leading-[1.6] text-[#353535] max-w-[52ch]">
+                    <p className="text-[15px] sm:text-[16px] leading-[1.65] text-[#263746] max-w-[52ch]">
                       {submissionSuccess.message}
                     </p>
                   </div>
@@ -277,7 +277,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     <button
                       type="button"
                       onClick={() => setSubmissionSuccess(null)}
-                      className="rounded-full bg-[#07503f] text-white px-6 py-3 text-[14px] font-medium hover:bg-[#123b65] transition-colors"
+                      className="rounded-lg bg-[#123B65] text-white px-6 py-3 text-[14px] font-semibold hover:bg-[#237A55] transition-colors"
                     >
                       Submit Another Inquiry
                     </button>
@@ -290,11 +290,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                   className="space-y-5"
                 >
                   <div className="mb-2">
-                    <h2 className="font-editorial font-medium text-[32px] leading-[1.15] text-[#212529]">
+                    <h2 className="text-[26px] font-bold leading-[1.2] text-[#123B65]">
                       Business Inquiry Form
                     </h2>
                     {topicContext && (
-                      <p className="mt-1 text-xs font-medium text-[#07503f]">
+                      <p className="mt-1 text-xs font-semibold text-[#237A55]">
                         Topic selected: {topicContext}
                       </p>
                     )}
@@ -303,12 +303,12 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                   {serverError && (
                     <div
                       role="alert"
-                      className="rounded-[16px] bg-[#fceace] border border-[#353535]/20 p-4 flex items-start gap-3 text-[14px] text-[#212529]"
+                      className="rounded-xl bg-[#EAF1F7] border border-[#123B65]/20 p-4 flex items-start gap-3 text-[14px] text-[#123B65]"
                     >
-                      <AlertCircle className="w-5 h-5 text-[#212529] shrink-0 mt-0.5" />
+                      <AlertCircle className="w-5 h-5 text-[#123B65] shrink-0 mt-0.5" />
                       <div>
-                        <p className="font-semibold">Unable to send inquiry</p>
-                        <p className="mt-0.5 text-[#353535]">{serverError}</p>
+                        <p className="font-bold">Unable to send inquiry</p>
+                        <p className="mt-0.5 text-[#263746]">{serverError}</p>
                       </div>
                     </div>
                   )}
@@ -332,7 +332,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     <div>
                       <label
                         htmlFor="fullName"
-                        className="block text-[13px] font-medium text-[#212529] mb-2"
+                        className="block text-[13px] font-semibold text-[#123B65] mb-2"
                       >
                         Full name <span aria-hidden="true">*</span>
                       </label>
@@ -350,7 +350,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                           }))
                         }
                         placeholder="Your full name"
-                        className="w-full rounded-[33px] bg-white border border-[#c3cda7] px-5 py-3 text-[15px] text-[#212529] placeholder:text-[#6d6d6d] focus:border-[#07503f] focus:outline-none"
+                        className="w-full rounded-lg bg-white border border-[#123B65]/20 px-4 py-3 text-[15px] text-[#263746] placeholder:text-[#263746]/50 focus:border-[#237A55] focus:outline-none"
                       />
                       {fieldErrors.fullName && (
                         <p className="mt-1.5 text-xs text-[#b91c1c]">
@@ -362,7 +362,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     <div>
                       <label
                         htmlFor="email"
-                        className="block text-[13px] font-medium text-[#212529] mb-2"
+                        className="block text-[13px] font-semibold text-[#123B65] mb-2"
                       >
                         Email address <span aria-hidden="true">*</span>
                       </label>
@@ -380,7 +380,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                           }))
                         }
                         placeholder="name@company.com"
-                        className="w-full rounded-[33px] bg-white border border-[#c3cda7] px-5 py-3 text-[15px] text-[#212529] placeholder:text-[#6d6d6d] focus:border-[#07503f] focus:outline-none"
+                        className="w-full rounded-lg bg-white border border-[#123B65]/20 px-4 py-3 text-[15px] text-[#263746] placeholder:text-[#263746]/50 focus:border-[#237A55] focus:outline-none"
                       />
                       {fieldErrors.email && (
                         <p className="mt-1.5 text-xs text-[#b91c1c]">
@@ -394,7 +394,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     <div>
                       <label
                         htmlFor="phone"
-                        className="block text-[13px] font-medium text-[#212529] mb-2"
+                        className="block text-[13px] font-semibold text-[#123B65] mb-2"
                       >
                         WhatsApp / phone <span aria-hidden="true">*</span>
                       </label>
@@ -412,7 +412,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                           }))
                         }
                         placeholder="+62 ..."
-                        className="w-full rounded-[33px] bg-white border border-[#c3cda7] px-5 py-3 text-[15px] text-[#212529] placeholder:text-[#6d6d6d] focus:border-[#07503f] focus:outline-none"
+                        className="w-full rounded-lg bg-white border border-[#123B65]/20 px-4 py-3 text-[15px] text-[#263746] placeholder:text-[#263746]/50 focus:border-[#237A55] focus:outline-none"
                       />
                       {fieldErrors.phone && (
                         <p className="mt-1.5 text-xs text-[#b91c1c]">
@@ -424,7 +424,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     <div>
                       <label
                         htmlFor="category"
-                        className="block text-[13px] font-medium text-[#212529] mb-2"
+                        className="block text-[13px] font-semibold text-[#123B65] mb-2"
                       >
                         Inquiry category <span aria-hidden="true">*</span>
                       </label>
@@ -439,7 +439,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                             category: e.target.value as InquiryCategory,
                           }))
                         }
-                        className="w-full rounded-[33px] bg-white border border-[#c3cda7] px-5 py-3 text-[15px] text-[#212529] focus:border-[#07503f] focus:outline-none"
+                        className="w-full rounded-lg bg-white border border-[#123B65]/20 px-4 py-3 text-[15px] text-[#263746] focus:border-[#237A55] focus:outline-none"
                       >
                         {CATEGORIES.map((cat) => (
                           <option key={cat} value={cat}>
@@ -458,7 +458,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                   <div>
                     <label
                       htmlFor="message"
-                      className="block text-[13px] font-medium text-[#212529] mb-2"
+                      className="block text-[13px] font-semibold text-[#123B65] mb-2"
                     >
                       Message <span aria-hidden="true">*</span>
                     </label>
@@ -475,7 +475,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         }))
                       }
                       placeholder="Share your product requirements, target specifications, trading request, or project scope..."
-                      className="w-full rounded-[20px] bg-white border border-[#c3cda7] px-5 py-3.5 text-[15px] text-[#212529] placeholder:text-[#6d6d6d] focus:border-[#07503f] focus:outline-none"
+                      className="w-full rounded-lg bg-white border border-[#123B65]/20 px-4 py-3 text-[15px] text-[#263746] placeholder:text-[#263746]/50 focus:border-[#237A55] focus:outline-none"
                     />
                     {fieldErrors.message && (
                       <p className="mt-1.5 text-xs text-[#b91c1c]">
@@ -495,9 +495,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                             privacyConsent: e.target.checked,
                           }))
                         }
-                        className="mt-1 w-4 h-4 accent-[#07503f] rounded shrink-0"
+                        className="mt-1 w-4 h-4 accent-[#237A55] rounded shrink-0"
                       />
-                      <span className="text-[13px] leading-[1.55] text-[#353535]">
+                      <span className="text-[13px] leading-[1.55] text-[#263746]">
                         I agree to allow Agronesia Multi Trading to receive and
                         process the contact information provided above for
                         responding to this business inquiry, in accordance with
@@ -505,7 +505,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         <button
                           type="button"
                           onClick={() => onNavigate('/privacy')}
-                          className="underline text-[#07503f] hover:text-[#123b65] font-medium"
+                          className="underline text-[#123B65] hover:text-[#237A55] font-semibold"
                         >
                           Privacy Policy
                         </button>
@@ -523,7 +523,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="inline-flex items-center justify-center gap-2 rounded-full bg-[#07503f] text-white px-8 py-3.5 text-[15px] font-semibold tracking-[0.02em] whitespace-nowrap transition-colors duration-150 hover:bg-[#123b65] disabled:opacity-60 disabled:cursor-not-allowed"
+                      className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#123B65] text-white px-7 py-3.5 text-[15px] font-semibold tracking-[0.01em] whitespace-nowrap shadow-xs transition-colors duration-150 hover:bg-[#237A55] disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                       <span>
                         {submitting ? 'Sending Inquiry...' : 'Start a Conversation'}

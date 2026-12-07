@@ -10,10 +10,10 @@ export const AgronesiaMark: React.FC<AgronesiaMarkProps> = ({
   showSubtext = false,
 }) => {
   const isDarkSurface = variant === 'header' || variant === 'footer';
-  const leftLeafColor = isDarkSurface ? '#e8fe85' : '#65a817';
-  const rightLeafColor = isDarkSurface ? '#ffffff' : '#123b65';
-  const wordColor = isDarkSurface ? '#ffffff' : '#123b65';
-  const subColor = isDarkSurface ? 'rgba(255,255,255,0.82)' : '#212529';
+  const leftLeafColor = isDarkSurface ? '#DCEBE4' : '#237A55';
+  const rightLeafColor = isDarkSurface ? '#FFFFFF' : '#123B65';
+  const wordColor = isDarkSurface ? '#FFFFFF' : '#123B65';
+  const subColor = isDarkSurface ? '#DCEBE4' : '#263746';
 
   return (
     <span className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 select-none">
@@ -38,14 +38,14 @@ export const AgronesiaMark: React.FC<AgronesiaMarkProps> = ({
 
       <span className="flex flex-col leading-none">
         <span
-          className="text-[21px] font-bold tracking-[-0.03em]"
+          className="text-[20px] font-bold tracking-[-0.025em]"
           style={{ color: wordColor }}
         >
           agronesia
         </span>
         {showSubtext && (
           <span
-            className="text-[11px] font-normal tracking-[0.04em] mt-0.5"
+            className="text-[11px] font-medium tracking-[0.04em] mt-0.5"
             style={{ color: subColor }}
           >
             multi trading

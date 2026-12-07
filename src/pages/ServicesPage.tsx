@@ -16,16 +16,16 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
   };
 
   return (
-    <div className="bg-[#f1efdf]">
-      <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
+    <div className="bg-[#FFFFFF]">
+      <section className="bg-[#123B65] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#DCEBE4] mb-4">
             Our Services
           </p>
-          <h1 className="font-editorial font-light text-[44px] sm:text-[62px] leading-[1.04] tracking-[-0.014em] text-white text-balance max-w-[18ch]">
+          <h1 className="text-[36px] sm:text-[52px] font-bold leading-[1.08] tracking-[-0.025em] text-white text-balance max-w-[18ch]">
             Five Integrated Agricultural Services.
           </h1>
-          <p className="mt-5 text-[18px] leading-[1.58] text-white/85 max-w-[58ch]">
+          <p className="mt-5 text-[17px] sm:text-[18px] leading-[1.62] text-[#EAF1F7]/90 max-w-[58ch]">
             From Soilblock nursery operations and contract farming partnerships
             to domestic and international commodity trading, post-harvest
             development, and applied agricultural research.
@@ -37,7 +37,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
                 key={service.id}
                 type="button"
                 onClick={() => scrollToSection(service.id)}
-                className="rounded-full bg-white/10 border border-white/25 text-white px-5 py-2 text-[13px] font-medium whitespace-nowrap hover:bg-white hover:text-[#212529] transition-colors"
+                className="rounded-lg bg-white/10 border border-white/25 text-white px-4 py-2 text-[13px] font-medium whitespace-nowrap hover:bg-[#237A55] hover:border-[#237A55] transition-colors"
               >
                 {service.number}. {service.title}
               </button>
@@ -46,21 +46,29 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-12">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-10">
         {SERVICE_PILLARS.map((service, idx) => {
           const isReversed = idx % 2 === 1;
+          const isSoftGreen = service.cardSurface === '#dcebe4';
+          const isIceBlue = service.cardSurface === '#eaf1f7';
           return (
             <section
               key={service.id}
               id={service.id}
               style={{ backgroundColor: service.cardSurface }}
-              className="rounded-[24px] p-7 sm:p-11 scroll-mt-24 border border-[#c3cda7]/40"
+              className={`rounded-2xl p-6 sm:p-10 scroll-mt-24 border shadow-xs ${
+                isSoftGreen
+                  ? 'border-[#237A55]/20'
+                  : isIceBlue
+                    ? 'border-[#123B65]/15'
+                    : 'border-[#123B65]/12'
+              }`}
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                 <div
                   className={`lg:col-span-6 ${isReversed ? 'lg:order-2' : ''}`}
                 >
-                  <div className="rounded-[18px] overflow-hidden bg-white">
+                  <div className="rounded-xl overflow-hidden bg-white border border-[#123B65]/10">
                     {service.id === 'research-development' ? (
                       <div className="aspect-[4/3]">
                         <AgTechSchematic />
@@ -85,25 +93,29 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
                     isReversed ? 'lg:order-1' : ''
                   }`}
                 >
-                  <div className="flex flex-wrap items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-[#07503f]">
+                  <div
+                    className={`flex flex-wrap items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] ${
+                      isSoftGreen ? 'text-[#123B65]' : 'text-[#237A55]'
+                    }`}
+                  >
                     <span className="tabular-nums">{service.number}</span>
                     <span aria-hidden="true">·</span>
                     <span>{service.introLine}</span>
                     {service.status && (
                       <>
                         <span aria-hidden="true">·</span>
-                        <span className="text-[#123b65]">
+                        <span className="text-[#123B65]">
                           Status: In Development
                         </span>
                       </>
                     )}
                   </div>
 
-                  <h2 className="font-editorial font-light text-[36px] sm:text-[44px] leading-[1.08] text-[#212529]">
+                  <h2 className="text-[28px] sm:text-[36px] font-bold leading-[1.14] tracking-[-0.02em] text-[#123B65]">
                     {service.title}
                   </h2>
 
-                  <p className="text-[16px] sm:text-[17px] leading-[1.62] text-[#353535] max-w-[54ch]">
+                  <p className="text-[15px] sm:text-[16px] leading-[1.65] text-[#263746] max-w-[54ch]">
                     {service.fullDesc}
                   </p>
 
@@ -111,11 +123,11 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
                     {service.focusPoints.map((point) => (
                       <li
                         key={point}
-                        className="flex items-start gap-2.5 text-[15px] text-[#212529]"
+                        className="flex items-start gap-2.5 text-[15px] text-[#263746]"
                       >
                         <Check
-                          className="w-4 h-4 text-[#237a55] mt-1 shrink-0"
-                          strokeWidth={2}
+                          className="w-4 h-4 text-[#237A55] mt-1 shrink-0"
+                          strokeWidth={2.2}
                         />
                         <span>{point}</span>
                       </li>
@@ -134,7 +146,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
                           )}&topic=${encodeURIComponent(service.title)}`,
                         )
                       }
-                      className="inline-flex items-center gap-2 rounded-full bg-[#07503f] text-white px-7 py-3 text-[14px] font-semibold tracking-[0.02em] whitespace-nowrap hover:bg-[#123b65] transition-colors"
+                      className="inline-flex items-center gap-2 rounded-lg bg-[#123B65] text-white px-6 py-3 text-[14px] font-semibold tracking-[0.01em] whitespace-nowrap shadow-xs hover:bg-[#237A55] transition-colors"
                     >
                       <span>{service.ctaService}</span>
                       <ArrowRight className="w-4 h-4" />

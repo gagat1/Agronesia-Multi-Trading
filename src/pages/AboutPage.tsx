@@ -19,46 +19,46 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
   const [profileLang, setProfileLang] = useState<'en' | 'id'>('en');
 
   return (
-    <div className="bg-[#f1efdf]">
-      <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
+    <div className="bg-[#FFFFFF]">
+      <section className="bg-[#123B65] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#DCEBE4] mb-4">
             About Us
           </p>
-          <h1 className="font-editorial font-light text-[44px] sm:text-[62px] leading-[1.04] tracking-[-0.014em] text-white text-balance max-w-[16ch]">
+          <h1 className="text-[36px] sm:text-[52px] font-bold leading-[1.08] tracking-[-0.025em] text-white text-balance max-w-[16ch]">
             About Agronesia
           </h1>
-          <p className="mt-5 text-[18px] sm:text-[20px] leading-[1.55] text-white/85 max-w-[54ch]">
+          <p className="mt-5 text-[17px] sm:text-[19px] leading-[1.6] text-[#EAF1F7]/90 max-w-[54ch]">
             A business built around the connections that move agriculture
             forward.
           </p>
         </div>
       </section>
 
-      <section className="py-16 sm:py-24 border-b border-[#c3cda7]/50">
+      <section className="py-16 sm:py-24 border-b border-[#123B65]/10">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white rounded-[20px] p-8 flex flex-col items-start gap-6">
+            <div className="bg-[#EAF1F7] rounded-2xl p-7 sm:p-8 border border-[#123B65]/15 flex flex-col items-start gap-6 shadow-xs">
               <img
                 src="/images/agronesia/agronesia-logo.png"
                 alt="Agronesia Multi Trading official logo"
-                className="h-20 w-auto object-contain"
+                className="h-20 w-auto object-contain bg-white rounded-xl p-2 border border-[#123B65]/10"
               />
-              <div className="space-y-1.5 text-[14px] text-[#353535]">
-                <p className="font-semibold text-[#123b65]">
+              <div className="space-y-1.5 text-[14px] text-[#263746]">
+                <p className="font-bold text-[#123B65] text-[15px]">
                   Agronesia Multi Trading
                 </p>
                 <p>
                   Integrated Agribusiness · Agricultural Technology ·
                   Agricultural Trading
                 </p>
-                <p className="text-[#6d6d6d]">
+                <p className="text-[#263746]/80">
                   The Miles, Mijen, Semarang, Indonesia
                 </p>
                 <p>
                   <a
                     href="mailto:agronesiamultitrading@gmail.com"
-                    className="text-[#07503f] hover:text-[#123b65] underline"
+                    className="text-[#237A55] hover:text-[#123B65] font-semibold underline"
                   >
                     agronesiamultitrading@gmail.com
                   </a>
@@ -70,28 +70,28 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               src="/images/agronesia/agronesia-plantation.jpg"
               alt="Agronesia field team collaborating with highland cabbage growers"
               aspectClass="aspect-[4/3]"
-              className="rounded-[20px]"
+              className="rounded-2xl border border-[#123B65]/12 shadow-xs"
             />
           </div>
 
           <div className="lg:col-span-7 space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-4">
-              <h2 className="font-editorial font-light text-[36px] sm:text-[44px] leading-[1.08] text-[#212529]">
+              <h2 className="text-[30px] sm:text-[38px] font-bold leading-[1.12] tracking-[-0.02em] text-[#123B65]">
                 Company Profile
               </h2>
 
               <div
-                className="inline-flex items-center p-1 bg-white rounded-full border border-[#c3cda7]"
+                className="inline-flex items-center p-1 bg-[#EAF1F7] rounded-lg border border-[#123B65]/15"
                 role="group"
                 aria-label="Company profile language"
               >
                 <button
                   type="button"
                   onClick={() => setProfileLang('en')}
-                  className={`px-4 py-1.5 rounded-full text-xs font-medium transition-colors ${
+                  className={`px-4 py-1.5 rounded-md text-xs font-semibold transition-colors ${
                     profileLang === 'en'
-                      ? 'bg-[#07503f] text-white'
-                      : 'text-[#353535] hover:text-[#212529]'
+                      ? 'bg-[#123B65] text-white shadow-xs'
+                      : 'text-[#263746] hover:text-[#123B65]'
                   }`}
                 >
                   English
@@ -99,10 +99,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 <button
                   type="button"
                   onClick={() => setProfileLang('id')}
-                  className={`px-4 py-1.5 rounded-full text-xs font-medium transition-colors ${
+                  className={`px-4 py-1.5 rounded-md text-xs font-semibold transition-colors ${
                     profileLang === 'id'
-                      ? 'bg-[#07503f] text-white'
-                      : 'text-[#353535] hover:text-[#212529]'
+                      ? 'bg-[#123B65] text-white shadow-xs'
+                      : 'text-[#263746] hover:text-[#123B65]'
                   }`}
                 >
                   Bahasa Indonesia
@@ -111,7 +111,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             </div>
 
             {profileLang === 'en' ? (
-              <div className="space-y-5 text-[17px] leading-[1.68] text-[#353535] max-w-[60ch]">
+              <div className="space-y-5 text-[16px] sm:text-[17px] leading-[1.68] text-[#263746] max-w-[60ch]">
                 <p>
                   Agronesia Multi Trading is an agribusiness company focused on
                   agricultural trade, product development, and the advancement
@@ -137,7 +137,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 </p>
               </div>
             ) : (
-              <div className="space-y-5 text-[17px] leading-[1.68] text-[#353535] max-w-[60ch]">
+              <div className="space-y-5 text-[16px] sm:text-[17px] leading-[1.68] text-[#263746] max-w-[60ch]">
                 <p>
                   Agronesia Multi Trading merupakan perusahaan yang bergerak di
                   bidang agribisnis dengan fokus pada perdagangan hasil
@@ -169,13 +169,16 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      <section className="py-16 sm:py-24 border-b border-[#c3cda7]/50">
+      <section className="py-16 sm:py-24 border-b border-[#123B65]/10">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-5">
-            <h2 className="font-editorial font-light text-[38px] sm:text-[48px] leading-[1.06] text-[#212529]">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[#237A55]">
+              Our Perspective
+            </p>
+            <h2 className="text-[32px] sm:text-[40px] font-bold leading-[1.12] tracking-[-0.02em] text-[#123B65]">
               Our Story
             </h2>
-            <div className="space-y-4 text-[17px] leading-[1.66] text-[#353535] max-w-[58ch]">
+            <div className="space-y-4 text-[16px] sm:text-[17px] leading-[1.68] text-[#263746] max-w-[58ch]">
               <p>
                 Agronesia was shaped by an understanding that agriculture is a
                 chain of connected activities. Product quality depends on what
@@ -202,7 +205,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               src="/images/agronesia/agronesia-packing-facility.png"
               alt="Inspection and post-harvest handling of fresh agricultural produce in crates"
               aspectClass="aspect-[16/10]"
-              className="rounded-[20px]"
+              className="rounded-2xl border border-[#123B65]/12 shadow-xs"
             />
           </div>
         </div>
@@ -211,20 +214,23 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
       <section className="py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 space-y-10">
           <div className="max-w-[640px] space-y-3">
-            <h2 className="font-editorial font-light text-[38px] sm:text-[48px] leading-[1.06] text-[#212529]">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[#237A55]">
+              Direction &amp; Commitments
+            </p>
+            <h2 className="text-[32px] sm:text-[40px] font-bold leading-[1.12] tracking-[-0.02em] text-[#123B65]">
               Vision &amp; Mission
             </h2>
-            <p className="text-[14px] text-[#6d6d6d]">
+            <p className="text-[15px] text-[#263746]/80">
               Company direction guiding our work across agricultural trade,
               products, services, and technology.
             </p>
           </div>
 
-          <div className="bg-[#b2cee7] rounded-[20px] p-8 sm:p-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#123b65] mb-3">
+          <div className="bg-[#EAF1F7] border border-[#123B65]/15 rounded-2xl p-8 sm:p-10 shadow-xs">
+            <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#237A55] mb-3">
               Vision
             </p>
-            <p className="font-editorial font-normal text-[28px] sm:text-[36px] leading-[1.22] text-[#212529] max-w-[44ch]">
+            <p className="text-[24px] sm:text-[30px] font-bold leading-[1.28] tracking-[-0.015em] text-[#123B65] max-w-[44ch]">
               To become a trusted and integrated agribusiness company that
               connects agricultural production, technology, and markets.
             </p>
@@ -232,30 +238,36 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {MISSION_ITEMS.map((mission, idx) => {
-              const surfaces = ['#e6ecd5', '#fceace', '#ffffff'];
-              const bg = surfaces[idx % surfaces.length];
+              const isHighlighted = idx % 2 === 0;
               return (
                 <div
                   key={idx}
-                  style={{ backgroundColor: bg }}
-                  className="rounded-[20px] p-[30px] flex flex-col justify-between gap-5"
+                  className={`rounded-2xl p-7 flex flex-col justify-between gap-5 border shadow-xs ${
+                    isHighlighted
+                      ? 'bg-[#DCEBE4] border-[#237A55]/20'
+                      : 'bg-[#FFFFFF] border-[#123B65]/12'
+                  }`}
                 >
-                  <span className="text-xs font-semibold tracking-[0.08em] text-[#07503f] tabular-nums">
+                  <span
+                    className={`text-xs font-bold tracking-[0.08em] tabular-nums ${
+                      isHighlighted ? 'text-[#123B65]' : 'text-[#237A55]'
+                    }`}
+                  >
                     0{idx + 1}
                   </span>
-                  <p className="text-[16px] leading-[1.6] text-[#212529]">
+                  <p className="text-[15px] sm:text-[16px] leading-[1.62] text-[#263746] font-medium">
                     {mission}
                   </p>
                 </div>
               );
             })}
 
-            <div className="bg-[#07503f] text-white on-dark rounded-[20px] p-[30px] flex flex-col justify-between gap-6">
+            <div className="bg-[#123B65] text-white on-dark rounded-2xl p-7 flex flex-col justify-between gap-6 shadow-xs">
               <div>
-                <p className="text-xs uppercase tracking-[0.08em] text-[#e8fe85] mb-2">
+                <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#DCEBE4] mb-2">
                   Partnerships
                 </p>
-                <p className="font-editorial text-[26px] leading-[1.2] text-white">
+                <p className="text-[22px] font-bold leading-[1.28] text-white">
                   Interested in collaborating across Indonesia or regional
                   markets?
                 </p>
@@ -265,7 +277,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 onClick={() =>
                   onNavigate('/contact', undefined, '?category=Partnership')
                 }
-                className="self-start inline-flex items-center gap-2 rounded-full bg-white text-[#212529] px-6 py-2.5 text-[14px] font-medium hover:bg-[#e8fe85] transition-colors"
+                className="self-start inline-flex items-center gap-2 rounded-lg bg-[#237A55] text-white px-5 py-2.5 text-[14px] font-semibold hover:bg-[#1B6143] transition-colors"
               >
                 <span>Get to Know Us</span>
                 <ArrowRight className="w-4 h-4" />

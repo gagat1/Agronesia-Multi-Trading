@@ -23,12 +23,12 @@ export const EditorialPhoto: React.FC<EditorialPhotoProps> = ({
   if (!src || hasError) {
     return (
       <div
-        className={`relative overflow-hidden bg-[#e6ecd5] flex flex-col items-center justify-center p-6 text-center ${aspectClass} ${className}`}
+        className={`relative overflow-hidden bg-[#DCEBE4] flex flex-col items-center justify-center p-6 text-center ${aspectClass} ${className}`}
         role="img"
         aria-label={alt}
       >
-        <Sprout className="w-8 h-8 text-[#07503f] mb-2" strokeWidth={1.5} />
-        <p className="text-xs text-[#353535] max-w-[26ch] leading-relaxed">{alt}</p>
+        <Sprout className="w-8 h-8 text-[#237A55] mb-2" strokeWidth={1.75} />
+        <p className="text-xs text-[#263746] max-w-[26ch] leading-relaxed">{alt}</p>
       </div>
     );
   }
@@ -52,13 +52,13 @@ export const AgTechSchematic: React.FC<{ className?: string }> = ({
 }) => {
   return (
     <div
-      className={`relative w-full h-full bg-[#eaf1f7] rounded-[14px] p-5 flex flex-col justify-between border border-[#c3cda7]/60 ${className}`}
+      className={`relative w-full h-full bg-[#EAF1F7] rounded-xl p-5 flex flex-col justify-between border border-[#123B65]/12 ${className}`}
       role="img"
       aria-label="Schematic diagram of controlled greenhouse, fertigation, irrigation, and environmental monitoring systems"
     >
-      <div className="flex items-center justify-between text-[11px] font-medium tracking-[0.04em] uppercase text-[#123b65]">
+      <div className="flex items-center justify-between text-[11px] font-semibold tracking-[0.05em] uppercase text-[#123B65]">
         <span>System Architecture</span>
-        <span>Site-Matched Controls</span>
+        <span className="text-[#237A55]">Site-Matched Controls</span>
       </div>
 
       <svg
@@ -69,40 +69,40 @@ export const AgTechSchematic: React.FC<{ className?: string }> = ({
       >
         <path
           d="M36 92L210 26L384 92V186H36V92Z"
-          stroke="#123b65"
+          stroke="#123B65"
           strokeWidth="2"
-          fill="#ffffff"
-          fillOpacity="0.65"
+          fill="#FFFFFF"
+          fillOpacity="0.85"
         />
-        <line x1="210" y1="26" x2="210" y2="186" stroke="#c3cda7" strokeWidth="1.5" strokeDasharray="4 4" />
-        <line x1="36" y1="92" x2="384" y2="92" stroke="#c3cda7" strokeWidth="1.5" />
+        <line x1="210" y1="26" x2="210" y2="186" stroke="#123B65" strokeOpacity="0.25" strokeWidth="1.5" strokeDasharray="4 4" />
+        <line x1="36" y1="92" x2="384" y2="92" stroke="#123B65" strokeOpacity="0.25" strokeWidth="1.5" />
 
-        <rect x="165" y="54" width="90" height="26" rx="13" fill="#07503f" />
-        <text x="210" y="71" textAnchor="middle" fill="#ffffff" fontSize="10" fontWeight="600">
+        <rect x="160" y="54" width="100" height="26" rx="6" fill="#123B65" />
+        <text x="210" y="71" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="600">
           Climate Sensors
         </text>
 
-        <rect x="58" y="114" width="112" height="52" rx="10" fill="#e6ecd5" stroke="#237a55" strokeWidth="1.5" />
-        <text x="114" y="137" textAnchor="middle" fill="#212529" fontSize="11" fontWeight="600">
+        <rect x="58" y="114" width="112" height="52" rx="8" fill="#DCEBE4" stroke="#237A55" strokeWidth="1.5" />
+        <text x="114" y="137" textAnchor="middle" fill="#123B65" fontSize="11" fontWeight="700">
           Fertigation Unit
         </text>
-        <text x="114" y="153" textAnchor="middle" fill="#353535" fontSize="9.5">
+        <text x="114" y="153" textAnchor="middle" fill="#263746" fontSize="9.5">
           Dosing &amp; Mixing
         </text>
 
-        <path d="M170 140H242" stroke="#237a55" strokeWidth="2" />
-        <polygon points="242,135 250,140 242,145" fill="#237a55" />
+        <path d="M170 140H242" stroke="#237A55" strokeWidth="2" />
+        <polygon points="242,135 250,140 242,145" fill="#237A55" />
 
-        <rect x="252" y="114" width="112" height="52" rx="10" fill="#fceace" stroke="#353535" strokeWidth="1.2" />
-        <text x="308" y="137" textAnchor="middle" fill="#212529" fontSize="11" fontWeight="600">
+        <rect x="252" y="114" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#123B65" strokeWidth="1.5" />
+        <text x="308" y="137" textAnchor="middle" fill="#123B65" fontSize="11" fontWeight="700">
           Drip Irrigation
         </text>
-        <text x="308" y="153" textAnchor="middle" fill="#353535" fontSize="9.5">
+        <text x="308" y="153" textAnchor="middle" fill="#263746" fontSize="9.5">
           Controlled Root Zone
         </text>
       </svg>
 
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#353535] border-t border-[#c3cda7]/50 pt-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-[#263746] border-t border-[#123B65]/12 pt-3">
         <span>Greenhouse · Irrigation · Fertigation · Automation</span>
       </div>
     </div>
@@ -121,18 +121,18 @@ export const SoilblockMachineSchematic: React.FC<{ className?: string }> = ({
 
   return (
     <div
-      className={`bg-[#ffffff] border border-[#c3cda7] rounded-[20px] p-6 sm:p-8 ${className}`}
+      className={`bg-[#FFFFFF] border border-[#123B65]/12 rounded-2xl p-6 sm:p-8 shadow-xs ${className}`}
     >
-      <div className="flex flex-wrap items-baseline justify-between gap-2 mb-6 pb-4 border-b border-[#efefef]">
+      <div className="flex flex-wrap items-baseline justify-between gap-2 mb-6 pb-4 border-b border-[#EAF1F7]">
         <div>
-          <p className="text-xs font-medium uppercase tracking-[0.06em] text-[#237a55]">
+          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#237A55]">
             Production Workflow Architecture
           </p>
-          <h4 className="font-editorial text-2xl sm:text-3xl font-normal text-[#212529] mt-1">
+          <h4 className="text-xl sm:text-2xl font-bold tracking-[-0.015em] text-[#123B65] mt-1">
             Modular Soilblock Press Line
           </h4>
         </div>
-        <span className="text-xs text-[#6d6d6d] tabular-nums">
+        <span className="text-xs font-medium text-[#263746]/80 tabular-nums">
           Drive Record: 8.5 HP · 3 Single-Phase Motors
         </span>
       </div>
@@ -141,14 +141,14 @@ export const SoilblockMachineSchematic: React.FC<{ className?: string }> = ({
         {stages.map((s) => (
           <div
             key={s.step}
-            className="bg-[#f1efdf] rounded-[14px] p-4 flex flex-col justify-between"
+            className="bg-[#EAF1F7] rounded-xl p-4 flex flex-col justify-between border border-[#123B65]/10"
           >
-            <span className="text-xs font-semibold text-[#07503f] tabular-nums">
+            <span className="text-xs font-bold text-[#237A55] tabular-nums">
               {s.step}
             </span>
             <div className="mt-4">
-              <p className="text-sm font-semibold text-[#212529]">{s.name}</p>
-              <p className="text-xs text-[#353535] mt-1 leading-relaxed">{s.detail}</p>
+              <p className="text-sm font-bold text-[#123B65]">{s.name}</p>
+              <p className="text-xs text-[#263746] mt-1 leading-relaxed">{s.detail}</p>
             </div>
           </div>
         ))}

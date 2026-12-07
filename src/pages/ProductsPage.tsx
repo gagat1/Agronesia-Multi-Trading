@@ -89,16 +89,16 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
     filter === 'all' || filter === key;
 
   return (
-    <div className="bg-[#f1efdf]">
-      <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
+    <div className="bg-[#FFFFFF]">
+      <section className="bg-[#123B65] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
-          <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#DCEBE4] mb-4">
             Products &amp; Supply
           </p>
-          <h1 className="font-editorial font-light text-[44px] sm:text-[62px] leading-[1.04] tracking-[-0.014em] text-white text-balance max-w-[18ch]">
+          <h1 className="text-[36px] sm:text-[52px] font-bold leading-[1.08] tracking-[-0.025em] text-white text-balance max-w-[18ch]">
             Products for Practical Production &amp; Trade.
           </h1>
-          <p className="mt-5 text-[18px] leading-[1.58] text-white/85 max-w-[58ch]">
+          <p className="mt-5 text-[17px] sm:text-[18px] leading-[1.62] text-[#EAF1F7]/90 max-w-[58ch]">
             Explore our compressed Soilblock growing media, modular Soilblock
             production machinery, fresh agricultural commodities, and products
             currently in development.
@@ -124,9 +124,9 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                 role="tab"
                 aria-selected={filter === tab.id}
                 onClick={() => setFilter(tab.id)}
-                className={`rounded-full px-5 py-2 text-[13px] font-medium whitespace-nowrap transition-colors ${
+                className={`rounded-lg px-4 py-2 text-[13px] font-semibold whitespace-nowrap transition-colors ${
                   filter === tab.id
-                    ? 'bg-[#e8fe85] text-[#212529]'
+                    ? 'bg-[#237A55] text-white'
                     : 'bg-white/10 border border-white/25 text-white hover:bg-white/20'
                 }`}
               >
@@ -137,39 +137,39 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-14">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-12">
         {showSection('soilblock') && (
           <section
             id="soilblock"
-            className="bg-[#e6ecd5] rounded-[24px] p-7 sm:p-11 scroll-mt-24"
+            className="bg-[#FFFFFF] border border-[#123B65]/12 shadow-xs rounded-2xl p-6 sm:p-10 scroll-mt-24"
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
               <div className="lg:col-span-5">
-                <div className="bg-white rounded-[18px] p-4">
+                <div className="bg-[#EAF1F7]/40 rounded-xl p-4 border border-[#123B65]/10">
                   <EditorialPhoto
                     src="/images/agronesia/soilblock-product.png"
                     alt="Compressed Soilblock growing media tray by Agronesia Multi Trading"
                     aspectClass="aspect-[4/5]"
-                    imgClassName="object-contain bg-white"
+                    imgClassName="object-contain bg-white rounded-lg"
                   />
                 </div>
               </div>
 
               <div className="lg:col-span-7 space-y-6">
                 <div>
-                  <p className="text-xs font-medium uppercase tracking-[0.08em] text-[#07503f] mb-2">
+                  <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#237A55] mb-2">
                     01 · Compressed Nursery Media
                   </p>
-                  <h2 className="font-editorial font-light text-[38px] sm:text-[46px] leading-[1.06] text-[#212529]">
+                  <h2 className="text-[30px] sm:text-[38px] font-bold leading-[1.12] tracking-[-0.02em] text-[#123B65]">
                     Soilblock Growing Media
                   </h2>
-                  <p className="mt-3 text-[17px] font-medium text-[#212529]">
+                  <p className="mt-3 text-[16px] font-semibold text-[#263746]">
                     A compressed growing media solution for seedling and nursery
                     applications.
                   </p>
                 </div>
 
-                <div className="space-y-3 text-[15px] sm:text-[16px] leading-[1.64] text-[#353535] max-w-[60ch]">
+                <div className="space-y-3 text-[15px] sm:text-[16px] leading-[1.65] text-[#263746] max-w-[60ch]">
                   <p>
                     Soilblock is developed as a structured growing media format
                     for seedling production. Its compact block form offers an
@@ -184,18 +184,18 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                   </p>
                 </div>
 
-                <div className="bg-white rounded-[16px] overflow-hidden border border-[#c3cda7]/60">
+                <div className="bg-[#EAF1F7] rounded-xl overflow-hidden border border-[#123B65]/12">
                   <table className="w-full text-left border-collapse">
                     <tbody>
                       {SOILBLOCK_SPECS.map((row) => (
                         <tr
                           key={row.field}
-                          className="border-b border-[#efefef] last:border-b-0"
+                          className="border-b border-[#123B65]/10 last:border-b-0"
                         >
-                          <th className="py-3.5 px-4 sm:px-5 text-[13px] font-semibold text-[#212529] w-1/3 align-top">
+                          <th className="py-3.5 px-4 sm:px-5 text-[13px] font-bold text-[#123B65] w-1/3 align-top">
                             {row.field}
                           </th>
-                          <td className="py-3.5 px-4 sm:px-5 text-[14px] text-[#353535] leading-relaxed tabular-nums">
+                          <td className="py-3.5 px-4 sm:px-5 text-[14px] text-[#263746] leading-relaxed tabular-nums">
                             {row.detail}
                           </td>
                         </tr>
@@ -214,7 +214,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                         '?category=Product&topic=Soilblock%20Growing%20Media',
                       )
                     }
-                    className="inline-flex items-center gap-2 rounded-full bg-[#07503f] text-white px-7 py-3 text-[14px] font-semibold tracking-[0.02em] whitespace-nowrap hover:bg-[#123b65] transition-colors"
+                    className="inline-flex items-center gap-2 rounded-lg bg-[#237A55] text-white px-6 py-3 text-[14px] font-semibold tracking-[0.01em] whitespace-nowrap shadow-xs hover:bg-[#1B6143] transition-colors"
                   >
                     <span>Request Product Information</span>
                     <ArrowRight className="w-4 h-4" />
@@ -228,21 +228,21 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
         {showSection('machine') && (
           <section
             id="machine"
-            className="bg-[#b2cee7] rounded-[24px] p-7 sm:p-11 scroll-mt-24 space-y-8"
+            className="bg-[#EAF1F7] border border-[#123B65]/15 shadow-xs rounded-2xl p-6 sm:p-10 scroll-mt-24 space-y-8"
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-5 space-y-4">
-                <p className="text-xs font-medium uppercase tracking-[0.08em] text-[#123b65]">
+                <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#123B65]">
                   02 · Nursery Manufacturing Equipment
                 </p>
-                <h2 className="font-editorial font-light text-[38px] sm:text-[46px] leading-[1.06] text-[#212529]">
+                <h2 className="text-[30px] sm:text-[38px] font-bold leading-[1.12] tracking-[-0.02em] text-[#123B65]">
                   Soilblock Production Machine
                 </h2>
-                <p className="text-[17px] font-medium text-[#212529]">
+                <p className="text-[16px] font-semibold text-[#263746]">
                   A modular production system for manufacturing compressed
                   Soilblock growing media.
                 </p>
-                <div className="space-y-3 text-[15px] leading-[1.64] text-[#353535]">
+                <div className="space-y-3 text-[15px] leading-[1.65] text-[#263746]">
                   <p>
                     The Soilblock production machine is designed to support a
                     structured manufacturing process, from material mixing and
@@ -266,7 +266,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                         '?category=Product&topic=Soilblock%20Production%20Machine',
                       )
                     }
-                    className="inline-flex items-center gap-2 rounded-full bg-[#07503f] text-white px-7 py-3 text-[14px] font-semibold tracking-[0.02em] whitespace-nowrap hover:bg-[#123b65] transition-colors"
+                    className="inline-flex items-center gap-2 rounded-lg bg-[#123B65] text-white px-6 py-3 text-[14px] font-semibold tracking-[0.01em] whitespace-nowrap shadow-xs hover:bg-[#237A55] transition-colors"
                   >
                     <span>Discuss Machine Requirements</span>
                     <ArrowRight className="w-4 h-4" />
@@ -277,18 +277,18 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
               <div className="lg:col-span-7 space-y-6">
                 <SoilblockMachineSchematic />
 
-                <div className="bg-white rounded-[16px] overflow-hidden border border-[#123b65]/15">
+                <div className="bg-white rounded-xl overflow-hidden border border-[#123B65]/15">
                   <table className="w-full text-left border-collapse">
                     <tbody>
                       {MACHINE_SPECS.map((row) => (
                         <tr
                           key={row.field}
-                          className="border-b border-[#efefef] last:border-b-0"
+                          className="border-b border-[#EAF1F7] last:border-b-0"
                         >
-                          <th className="py-3.5 px-4 sm:px-5 text-[13px] font-semibold text-[#212529] w-1/3 align-top">
+                          <th className="py-3.5 px-4 sm:px-5 text-[13px] font-bold text-[#123B65] w-1/3 align-top">
                             {row.field}
                           </th>
-                          <td className="py-3.5 px-4 sm:px-5 text-[14px] text-[#353535] leading-relaxed tabular-nums">
+                          <td className="py-3.5 px-4 sm:px-5 text-[14px] text-[#263746] leading-relaxed tabular-nums">
                             {row.detail}
                           </td>
                         </tr>
@@ -304,17 +304,17 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
         {showSection('fresh') && (
           <section
             id="fresh-produce"
-            className="bg-[#fceace] rounded-[24px] p-7 sm:p-11 scroll-mt-24"
+            className="bg-[#FFFFFF] border border-[#123B65]/12 shadow-xs rounded-2xl p-6 sm:p-10 scroll-mt-24"
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               <div className="lg:col-span-6 space-y-5">
-                <p className="text-xs font-medium uppercase tracking-[0.08em] text-[#07503f]">
+                <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#237A55]">
                   03 · Commodity Trading
                 </p>
-                <h2 className="font-editorial font-light text-[38px] sm:text-[46px] leading-[1.06] text-[#212529]">
+                <h2 className="text-[30px] sm:text-[38px] font-bold leading-[1.12] tracking-[-0.02em] text-[#123B65]">
                   Fresh Agricultural Produce
                 </h2>
-                <p className="text-[16px] leading-[1.64] text-[#353535] max-w-[56ch]">
+                <p className="text-[15px] sm:text-[16px] leading-[1.65] text-[#263746] max-w-[56ch]">
                   Agronesia is involved in the trading of selected fresh
                   agricultural commodities. Product availability,
                   specifications, order volume, and delivery arrangements are
@@ -326,19 +326,19 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                   {FRESH_COMMODITIES.map((item) => (
                     <div
                       key={item.name}
-                      className="bg-white rounded-[14px] p-4 space-y-1.5"
+                      className="bg-[#DCEBE4] rounded-xl p-4 space-y-1.5 border border-[#237A55]/15"
                     >
-                      <h3 className="text-[15px] font-semibold text-[#212529]">
+                      <h3 className="text-[14px] font-bold text-[#123B65]">
                         {item.name}
                       </h3>
-                      <p className="text-[13px] text-[#353535] leading-relaxed">
+                      <p className="text-[13px] text-[#263746] leading-relaxed">
                         {item.note}
                       </p>
                     </div>
                   ))}
                 </div>
 
-                <p className="text-xs text-[#6d6d6d]">
+                <p className="text-xs text-[#263746]/80">
                   Additional seasonal commodities confirmed prior to supply
                   commitment based on harvest availability.
                 </p>
@@ -353,7 +353,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                         '?category=Trading&topic=Fresh%20Agricultural%20Produce',
                       )
                     }
-                    className="inline-flex items-center gap-2 rounded-full bg-[#07503f] text-white px-7 py-3 text-[14px] font-semibold tracking-[0.02em] whitespace-nowrap hover:bg-[#123b65] transition-colors"
+                    className="inline-flex items-center gap-2 rounded-lg bg-[#123B65] text-white px-6 py-3 text-[14px] font-semibold tracking-[0.01em] whitespace-nowrap shadow-xs hover:bg-[#237A55] transition-colors"
                   >
                     <span>Send a Trading Inquiry</span>
                     <ArrowRight className="w-4 h-4" />
@@ -366,13 +366,13 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                   src="/images/agronesia/agronesia-export-logistics.png"
                   alt="Refrigerated container trucks and forklift handling fresh vegetable exports"
                   aspectClass="aspect-[16/10]"
-                  className="rounded-[18px]"
+                  className="rounded-xl border border-[#123B65]/10"
                 />
                 <EditorialPhoto
                   src="/images/agronesia/agronesia-packing-facility.png"
                   alt="Sorted cabbage crates inspected at cold storage facility"
                   aspectClass="aspect-[16/9]"
-                  className="rounded-[18px]"
+                  className="rounded-xl border border-[#123B65]/10"
                 />
               </div>
             </div>
@@ -382,23 +382,23 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
         {showSection('frozen') && (
           <section
             id="frozen"
-            className="bg-white rounded-[24px] p-7 sm:p-11 border border-[#c3cda7] scroll-mt-24"
+            className="bg-[#DCEBE4] rounded-2xl p-6 sm:p-10 border border-[#237A55]/20 scroll-mt-24"
           >
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
               <div className="space-y-3 max-w-[62ch]">
-                <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#123b65]">
+                <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#123B65]">
                   04 · Product Development Pipeline · Status: In Development
                 </p>
-                <h2 className="font-editorial font-light text-[34px] sm:text-[42px] leading-[1.08] text-[#212529]">
+                <h2 className="text-[28px] sm:text-[36px] font-bold leading-[1.14] tracking-[-0.02em] text-[#123B65]">
                   Frozen Agricultural Products
                 </h2>
-                <p className="text-[16px] leading-[1.64] text-[#353535]">
+                <p className="text-[15px] sm:text-[16px] leading-[1.65] text-[#263746]">
                   Agronesia is exploring opportunities in frozen agricultural
                   products as part of its product development direction. The
                   focus is on selected commodities and potential post-harvest
                   value creation.
                 </p>
-                <p className="text-[13px] text-[#6d6d6d]">
+                <p className="text-[13px] font-medium text-[#263746]/85">
                   In Development — commercial availability, processing
                   standards, and facility specifications are currently under
                   evaluation and not yet offered for commercial order.
@@ -414,7 +414,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                       '?category=Partnership&topic=Frozen%20Agricultural%20Products%20(Development)',
                     )
                   }
-                  className="inline-flex items-center gap-2 rounded-full border border-[#353535] text-[#212529] px-6 py-3 text-[14px] font-medium whitespace-nowrap hover:bg-[#07503f] hover:text-white hover:border-[#07503f] transition-colors"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#123B65] text-white px-6 py-3 text-[14px] font-semibold whitespace-nowrap shadow-xs hover:bg-[#237A55] transition-colors"
                 >
                   <span>Discuss Development</span>
                   <ArrowRight className="w-4 h-4" />
