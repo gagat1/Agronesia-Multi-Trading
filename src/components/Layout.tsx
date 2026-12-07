@@ -74,7 +74,7 @@ export const Layout: React.FC<LayoutProps> = ({
 
       {/* Sticky Deep Blue Header — Strict 3-Zone Top Bar Contract */}
       <header className="sticky top-0 z-40 w-full bg-[#123B65] text-white on-dark border-b border-white/10 shadow-xs">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 h-[68px] flex items-center justify-between gap-8">
           <a
             href="/"
             onClick={(e) => handleLinkClick(e, '/')}
