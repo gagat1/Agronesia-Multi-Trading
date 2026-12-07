@@ -1,0 +1,6 @@
+{
+  "name": "Agronesia Multi Trading",
+  "description": "Agronesia Multi Trading is an integrated agribusiness company connecting agricultural production, product development, practical farming solutions, and market opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
