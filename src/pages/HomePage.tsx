@@ -35,10 +35,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
   return (
     <div className="bg-[#FFFFFF]">
       {/* Hero Section */}
-      <section className="relative min-h-[82vh] flex items-center justify-center overflow-hidden bg-[#123B65] text-white on-dark">
+      <section className="relative min-h-[82vh] flex items-center justify-center overflow-hidden bg-[#263746] text-white on-dark">
         <img
-          src="/images/agronesia/agronesia-plantation.jpg"
-          alt="Agronesia highland vegetable plantation and field cultivation in Indonesia"
+          src="/assets/aistudio/background-agronesia_39b537cf.png"
+          alt="Aerial view of Agronesia cultivated agricultural plantations and farm plots in Indonesia"
           referrerPolicy="no-referrer"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
@@ -46,7 +46,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(180deg, rgba(18, 59, 101, 0.78) 0%, rgba(18, 59, 101, 0.58) 48%, rgba(18, 59, 101, 0.88) 100%)',
+              'linear-gradient(180deg, rgba(0, 0, 0, 0.38) 0%, rgba(0, 0, 0, 0.32) 50%, rgba(0, 0, 0, 0.48) 100%)',
           }}
         />
 
