@@ -90,7 +90,6 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
 
   return (
     <div className="bg-[#f1efdf]">
-      {/* Page Hero */}
       <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
@@ -105,7 +104,6 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
             currently in development.
           </p>
 
-          {/* Interactive Filter Controls */}
           <div
             className="mt-9 flex flex-wrap items-center gap-2"
             role="tablist"
@@ -140,7 +138,6 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
       </section>
 
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-14">
-        {/* 7.1 Soilblock Growing Media */}
         {showSection('soilblock') && (
           <section
             id="soilblock"
@@ -187,7 +184,6 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                   </p>
                 </div>
 
-                {/* Spec Table */}
                 <div className="bg-white rounded-[16px] overflow-hidden border border-[#c3cda7]/60">
                   <table className="w-full text-left border-collapse">
                     <tbody>
@@ -229,7 +225,6 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
           </section>
         )}
 
-        {/* 7.2 Soilblock Production Machine */}
         {showSection('machine') && (
           <section
             id="machine"
@@ -306,7 +301,6 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
           </section>
         )}
 
-        {/* 7.3 Fresh Agricultural Produce */}
         {showSection('fresh') && (
           <section
             id="fresh-produce"
@@ -385,7 +379,6 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
           </section>
         )}
 
-        {/* 7.4 Frozen Agricultural Products (IN DEVELOPMENT) */}
         {showSection('frozen') && (
           <section
             id="frozen"

@@ -146,7 +146,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Our Five Main Services — Asymmetric Bento / Quilted Pastel Grid */}
+      {/* Our Five Main Services */}
       <section className="bg-[#f1efdf] py-20 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
@@ -170,7 +170,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             </button>
           </div>
 
-          {/* Top Row: 2 Feature Services */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             {primaryRowServices.map((service) => (
               <article
@@ -217,7 +216,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             ))}
           </div>
 
-          {/* Bottom Row: 3 Services (Trading, Frozen [In Development], R&D) */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {secondaryRowServices.map((service) => (
               <article
@@ -354,7 +352,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* Card 1: Soilblock Growing Media */}
             <article className="bg-[#e6ecd5] rounded-[20px] p-[30px] flex flex-col justify-between">
               <div>
                 <EditorialPhoto
@@ -387,7 +384,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               </div>
             </article>
 
-            {/* Card 2: Soilblock Production Machine */}
             <article className="bg-[#b2cee7] rounded-[20px] p-[30px] flex flex-col justify-between">
               <div>
                 <div className="aspect-[4/3] rounded-[14px] bg-white p-5 mb-6 flex flex-col justify-between border border-[#123b65]/10">
@@ -438,7 +434,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               </div>
             </article>
 
-            {/* Card 3: Fresh Agricultural Produce */}
             <article className="bg-[#fceace] rounded-[20px] p-[30px] flex flex-col justify-between">
               <div>
                 <EditorialPhoto

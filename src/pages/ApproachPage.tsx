@@ -13,7 +13,6 @@ const STEP_SURFACES = ['#b2cee7', '#e6ecd5', '#fceace', '#ffffff'];
 export const ApproachPage: React.FC<ApproachPageProps> = ({ onNavigate }) => {
   return (
     <div className="bg-[#f1efdf]">
-      {/* Page Hero */}
       <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
@@ -30,7 +29,6 @@ export const ApproachPage: React.FC<ApproachPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* 4-Step Horizontal on Desktop / Vertical on Mobile */}
       <section className="py-16 sm:py-24 border-b border-[#c3cda7]/50">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -66,7 +64,6 @@ export const ApproachPage: React.FC<ApproachPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Field-to-Market Context */}
       <section className="py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6">
@@ -83,11 +80,11 @@ export const ApproachPage: React.FC<ApproachPageProps> = ({ onNavigate }) => {
               Connecting Field Realities with Market Standards
             </h2>
             <p className="text-[16px] sm:text-[17px] leading-[1.64] text-[#353535] max-w-[54ch]">
-              Across trading, nursery media, production machinery, and
-              protected agriculture, our methodology stays grounded in real
-              operating environments rather than abstract theory. Every business
-              relationship begins with clarity on specifications, roles, and
-              practical execution.
+              Across nursery operations, contract farming, commodity trading,
+              post-harvest development, and R&amp;D, our methodology stays
+              grounded in real operating environments rather than abstract
+              theory. Every business relationship begins with clarity on
+              specifications, roles, and practical execution.
             </p>
             <div className="pt-2 flex flex-wrap gap-3">
               <button

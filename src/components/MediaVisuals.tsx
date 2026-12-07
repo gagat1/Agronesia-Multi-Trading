@@ -67,7 +67,6 @@ export const AgTechSchematic: React.FC<{ className?: string }> = ({
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        {/* Greenhouse frame */}
         <path
           d="M36 92L210 26L384 92V186H36V92Z"
           stroke="#123b65"
@@ -78,13 +77,11 @@ export const AgTechSchematic: React.FC<{ className?: string }> = ({
         <line x1="210" y1="26" x2="210" y2="186" stroke="#c3cda7" strokeWidth="1.5" strokeDasharray="4 4" />
         <line x1="36" y1="92" x2="384" y2="92" stroke="#c3cda7" strokeWidth="1.5" />
 
-        {/* Environmental sensor node */}
         <rect x="165" y="54" width="90" height="26" rx="13" fill="#07503f" />
         <text x="210" y="71" textAnchor="middle" fill="#ffffff" fontSize="10" fontWeight="600">
           Climate Sensors
         </text>
 
-        {/* Fertigation & pump block */}
         <rect x="58" y="114" width="112" height="52" rx="10" fill="#e6ecd5" stroke="#237a55" strokeWidth="1.5" />
         <text x="114" y="137" textAnchor="middle" fill="#212529" fontSize="11" fontWeight="600">
           Fertigation Unit
@@ -93,7 +90,6 @@ export const AgTechSchematic: React.FC<{ className?: string }> = ({
           Dosing &amp; Mixing
         </text>
 
-        {/* Irrigation distribution */}
         <path d="M170 140H242" stroke="#237a55" strokeWidth="2" />
         <polygon points="242,135 250,140 242,145" fill="#237a55" />
 

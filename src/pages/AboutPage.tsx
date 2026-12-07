@@ -20,7 +20,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
   return (
     <div className="bg-[#f1efdf]">
-      {/* Page Hero */}
       <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
@@ -36,7 +35,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Company Profile (EN / ID ready copy from Deck 5.2 & 5.3) */}
       <section className="py-16 sm:py-24 border-b border-[#c3cda7]/50">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5 space-y-6">
@@ -171,7 +169,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Our Story */}
       <section className="py-16 sm:py-24 border-b border-[#c3cda7]/50">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-5">
@@ -211,7 +208,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Vision & Mission — Quilted Editorial Cards */}
       <section className="py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 space-y-10">
           <div className="max-w-[640px] space-y-3">
@@ -266,7 +262,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               </div>
               <button
                 type="button"
-                onClick={() => onNavigate('/contact', undefined, '?category=Partnership')}
+                onClick={() =>
+                  onNavigate('/contact', undefined, '?category=Partnership')
+                }
                 className="self-start inline-flex items-center gap-2 rounded-full bg-white text-[#212529] px-6 py-2.5 text-[14px] font-medium hover:bg-[#e8fe85] transition-colors"
               >
                 <span>Get to Know Us</span>

@@ -183,7 +183,6 @@ export const Layout: React.FC<LayoutProps> = ({
       <footer className="bg-[#07503f] text-white on-dark pt-20 sm:pt-28 pb-12">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-white/15">
-            {/* Brand Summary */}
             <div className="lg:col-span-4 space-y-5">
               <a
                 href="/"
@@ -202,7 +201,6 @@ export const Layout: React.FC<LayoutProps> = ({
               </p>
             </div>
 
-            {/* Footer Columns */}
             <div className="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-8">
               <div>
                 <h2 className="text-xs font-semibold uppercase tracking-[0.06em] text-white/60 mb-4">

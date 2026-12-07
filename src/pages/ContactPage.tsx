@@ -24,7 +24,7 @@ interface FormState {
   category: InquiryCategory;
   message: string;
   privacyConsent: boolean;
-  website: string; // hidden honeypot
+  website: string;
 }
 
 export const ContactPage: React.FC<ContactPageProps> = ({
@@ -87,13 +87,16 @@ export const ContactPage: React.FC<ContactPageProps> = ({
     }
     const phoneDigits = form.phone.replace(/[\s\-().+]/g, '');
     if (!/^\d{7,16}$/.test(phoneDigits)) {
-      errors.phone = 'Please enter a valid WhatsApp or phone number (7–16 digits).';
+      errors.phone =
+        'Please enter a valid WhatsApp or phone number (7–16 digits).';
     }
     if (form.message.trim().length < 10) {
-      errors.message = 'Please include at least 10 characters describing your inquiry.';
+      errors.message =
+        'Please include at least 10 characters describing your inquiry.';
     }
     if (!form.privacyConsent) {
-      errors.privacyConsent = 'Please confirm the privacy consent checkbox before sending.';
+      errors.privacyConsent =
+        'Please confirm the privacy consent checkbox before sending.';
     }
     return errors;
   };
@@ -144,7 +147,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
         }
         setServerError(
           data.error ||
-            'We could not submit your inquiry right now. Please try again or reach out using our official business contact details once confirmed.',
+            'We could not submit your inquiry right now. Please try again or email agronesiamultitrading@gmail.com directly.',
         );
         return;
       }
@@ -168,7 +171,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
       setTopicContext('');
     } catch {
       setServerError(
-        'Connection error while sending your inquiry. Please verify your network connection and try again.',
+        'Connection error while sending your inquiry. Please verify your network connection or email agronesiamultitrading@gmail.com.',
       );
     } finally {
       setSubmitting(false);
@@ -177,7 +180,6 @@ export const ContactPage: React.FC<ContactPageProps> = ({
 
   return (
     <div className="bg-[#f1efdf]">
-      {/* Page Hero */}
       <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
@@ -195,10 +197,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({
         </div>
       </section>
 
-      {/* Form & Contact Info Grid */}
       <section className="py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Contact Details Sidebar */}
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-[#e6ecd5] rounded-[20px] p-7 sm:p-8 space-y-6">
               <div>
@@ -250,7 +250,6 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             </div>
           </div>
 
-          {/* Inquiry Form */}
           <div className="lg:col-span-7">
             <div className="bg-white rounded-[24px] p-7 sm:p-10 border border-[#c3cda7]/60">
               {submissionSuccess ? (
@@ -314,7 +313,6 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     </div>
                   )}
 
-                  {/* Honeypot field hidden from human users */}
                   <div className="hidden" aria-hidden="true">
                     <label htmlFor="website-field">Website</label>
                     <input
@@ -527,7 +525,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       disabled={submitting}
                       className="inline-flex items-center justify-center gap-2 rounded-full bg-[#07503f] text-white px-8 py-3.5 text-[15px] font-semibold tracking-[0.02em] whitespace-nowrap transition-colors duration-150 hover:bg-[#123b65] disabled:opacity-60 disabled:cursor-not-allowed"
                     >
-                      <span>{submitting ? 'Sending Inquiry...' : 'Start a Conversation'}</span>
+                      <span>
+                        {submitting ? 'Sending Inquiry...' : 'Start a Conversation'}
+                      </span>
                       <Send className="w-4 h-4" />
                     </button>
                   </div>

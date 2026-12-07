@@ -26,12 +26,10 @@ export const AgronesiaMark: React.FC<AgronesiaMarkProps> = ({
         aria-hidden="true"
         className="shrink-0"
       >
-        {/* Left leaf (adapted from official Agronesia logo Page 19) */}
         <path
           d="M20.5 4C11.5 16.2 8.2 31.8 18.6 43.8C16.2 33.4 18.2 22.8 25.4 15.8C22.4 23.2 21.4 31.4 23.4 39.2C27.2 31.2 29.8 22.8 31.6 15.6C28.8 10.6 24.8 6.8 20.5 4Z"
           fill={leftLeafColor}
         />
-        {/* Right primary leaf */}
         <path
           d="M52.8 7.6C39.8 17.8 23.4 24.4 23.4 41.2C23.4 45.8 24.8 49.4 27.6 52C34.2 44.6 38.4 33.6 46.8 25.8C39.2 34.8 35.6 43.2 31.8 51.8C49.6 51.6 58.6 34.4 52.8 7.6Z"
           fill={rightLeafColor}

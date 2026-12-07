@@ -90,7 +90,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       'We provide practical nursery solutions built around the Soilblock compressed growing media system. By replacing conventional polybags with uniform compressed blocks, nurseries and growers achieve cleaner handling, structured tray layouts, and organized seedling preparation.',
     ctaHome: 'Explore Nursery System',
     ctaService: 'Discuss Nursery Service',
-    cardSurface: '#e6ecd5', // Sage Card
+    cardSurface: '#e6ecd5',
     image: '/images/agronesia/soilblock-product.png',
     imageAlt:
       'Compressed Soilblock growing media tray supporting organized seedling and nursery operations',
@@ -113,7 +113,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       'Our contract farming initiatives establish clear, collaborative partnerships with growers. We connect planting schedules, field-level cultivation guidance, and post-harvest quality expectations directly with real commercial market demand.',
     ctaHome: 'Explore Contract Farming',
     ctaService: 'Discuss Partnership',
-    cardSurface: '#fceace', // Peach Card
+    cardSurface: '#fceace',
     image: '/images/agronesia/agronesia-plantation.jpg',
     imageAlt:
       'Agronesia field representative working alongside highland vegetable growers in Indonesia',
@@ -136,7 +136,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       'Our commodity trading activities focus on sourcing selected fresh agricultural produce and coordinating reliable supply relationships for domestic and international markets, with disciplined attention to grading, packing, and cold-chain logistics.',
     ctaHome: 'Explore Trading',
     ctaService: 'Discuss Commodity Trade',
-    cardSurface: '#b2cee7', // Sky Card
+    cardSurface: '#b2cee7',
     image: '/images/agronesia/agronesia-export-logistics.png',
     imageAlt:
       'Refrigerated export containers and forklift loading fresh agricultural commodities',
@@ -160,7 +160,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     ctaHome: 'View Development Scope',
     ctaService: 'Discuss Development',
     status: 'IN DEVELOPMENT',
-    cardSurface: '#ffffff', // Pure White
+    cardSurface: '#ffffff',
     image: '/images/agronesia/agronesia-packing-facility.png',
     imageAlt:
       'Cold storage facility and sorted agricultural crates supporting post-harvest cold-chain development',
@@ -183,7 +183,7 @@ export const SERVICE_PILLARS: ServicePillar[] = [
       'Through Research and Development, we evaluate and refine growing media formulations, modular nursery machinery, protected greenhouse setups, irrigation, fertigation, and environmental monitoring systems matched to real operating conditions.',
     ctaHome: 'Explore R&D Focus',
     ctaService: 'Discuss R&D Collaboration',
-    cardSurface: '#eaf1f7', // Ice Blue
+    cardSurface: '#eaf1f7',
     imageAlt:
       'Architectural schematic of greenhouse climate monitoring, fertigation dosing, and drip irrigation systems',
     focusPoints: [

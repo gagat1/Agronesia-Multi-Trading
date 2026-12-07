@@ -25,7 +25,6 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onNavigate }) => {
 
   return (
     <div className="bg-[#f1efdf]">
-      {/* Page Hero */}
       <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
@@ -66,7 +65,6 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Verified Portfolio Grid */}
       <section className="py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8 space-y-12">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -130,7 +128,6 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onNavigate }) => {
             })}
           </div>
 
-          {/* Discuss a Project CTA */}
           <div className="bg-[#fceace] rounded-[24px] p-8 sm:p-12 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="max-w-[580px] space-y-2">
               <h2 className="font-editorial font-light text-[34px] sm:text-[42px] leading-[1.08] text-[#212529]">
@@ -155,7 +152,6 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Case Study Detail Modal */}
       {activeCase && (
         <div
           className="fixed inset-0 z-50 bg-[#07503f]/70 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6"

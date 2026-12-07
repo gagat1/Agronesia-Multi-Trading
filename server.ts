@@ -28,10 +28,7 @@ interface InquiryRecord {
   receivedAt: string;
 }
 
-// In-memory store for submitted inquiries during runtime
 const inquiryLog: InquiryRecord[] = [];
-
-// Simple rate limiting map: IP -> timestamps
 const rateLimitWindowMs = 10 * 60 * 1000;
 const rateLimitMax = 6;
 const ipRequests = new Map<string, number[]>();
@@ -88,7 +85,6 @@ async function startServer() {
       return;
     }
 
-    // Honeypot check: bots filling hidden "website" field get a neutral 200 without storing
     if (typeof body.website === 'string' && body.website.trim().length > 0) {
       res.status(200).json({
         ok: true,

@@ -17,7 +17,6 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
 
   return (
     <div className="bg-[#f1efdf]">
-      {/* Page Hero */}
       <section className="bg-[#07503f] text-white on-dark py-16 sm:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-[#e8fe85] mb-4">
@@ -32,7 +31,6 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
             development, and applied agricultural research.
           </p>
 
-          {/* Interactive Jump Tabs */}
           <div className="mt-9 flex flex-wrap items-center gap-2.5">
             {SERVICE_PILLARS.map((service) => (
               <button
@@ -48,7 +46,6 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Five Service Detailed Sections */}
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-12">
         {SERVICE_PILLARS.map((service, idx) => {
           const isReversed = idx % 2 === 1;
